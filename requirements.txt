@@ -1,0 +1,6 @@
+streamlit
+python-dotenv
+openai
+azure-ai-projects
+azure-identity
+pandas
